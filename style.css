@@ -67,6 +67,10 @@ menu separator {
 #custom-user {
 	padding: 0 16px;
 }
+box:hover > #custom-user, /* https://github.com/Alexays/Waybar/issues/5459 */
+#custom-user:hover {
+	color: @m_fg_alt;
+}
 
 #workspaces {
 	padding: 0 1px;
@@ -157,6 +161,7 @@ menu separator {
 	padding: 0 6px 0 1px;
 	background-color: @m_bg_1;
 }
+box:hover > #custom-update, /* https://github.com/Alexays/Waybar/issues/5459 */
 #custom-update:hover {
 	color: @m_fg_alt;
 }
@@ -206,6 +211,7 @@ menu separator {
 	padding: 0 19px 0 16px;
 	color: @m_accent;
 }
+box:hover > #custom-power, /* https://github.com/Alexays/Waybar/issues/5459 */
 #custom-power:hover {
 	background-color: @m_bg_alt;
 }
